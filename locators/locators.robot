@@ -1,0 +1,10 @@
+*** Variables ***
+${Buy}  xpath=(//div[text()='Buy'])[1]
+${Rent}  xpath=(//div[text()='Rent'])[1]
+${Commercial}  xpath=(//div[text()='Commercial'])[1]
+${Searchbar}  xpath=//input[@id='listPageSearchLocality']
+${Search}  xpath=//button[text()='Search']
+${Suggestions}  xpath=//div[@id='autocomplete-dropdown-container']
+${Property}  xpath=//article[@id='article_1']
+${Filter}  xpath=(//div[text()='2 BHK'])[1]
+${Skip}  xpath=//span[text()='Skip']
